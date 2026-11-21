@@ -1,0 +1,68 @@
+{
+ "voice": "am_puck",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 0.7,
+ "gap": 0.18,
+ "music": "bouncy",
+ "title": "Why The Other Line Always Moves Faster",
+ "sources": [
+  "Probability: with N equal lines, P(yours is fastest)=1/N (Bill Hammack / 'Why the other line is likely to move faster')",
+  "Baumeister et al. (2001), 'Bad is stronger than good': negative events are remembered more strongly"
+ ],
+ "lines": [
+  {
+   "text": "You pick a checkout line, and it instantly stops.",
+   "gap": 0.25
+  },
+  {
+   "text": "Every.",
+   "gap": 0.02
+  },
+  {
+   "text": "Single.",
+   "gap": 0.02
+  },
+  {
+   "text": "Time.",
+   "gap": 0.3
+  },
+  {
+   "text": "It's not a curse. It's math.",
+   "gap": 0.25
+  },
+  {
+   "text": "With three lines, only one can be the fastest."
+  },
+  {
+   "text": "So two out of three times, another line beats yours.",
+   "gap": 0.3
+  },
+  {
+   "text": "And then Brainy makes it worse.",
+   "gap": 0.2
+  },
+  {
+   "text": "He saves every loss in giant letters,"
+  },
+  {
+   "text": "and forgets every win.",
+   "gap": 0.3
+  },
+  {
+   "text": "So it feels like you always lose.",
+   "gap": 0.25
+  },
+  {
+   "text": "And the second you switch lines,",
+   "gap": 0.4
+  },
+  {
+   "text": "yep.",
+   "gap": 0.3
+  },
+  {
+   "text": "Do you switch lines, or stay loyal?"
+  }
+ ]
+}

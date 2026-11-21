@@ -1,0 +1,60 @@
+{
+ "voice": "am_puck",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 0.7,
+ "gap": 0.18,
+ "music": "bouncy",
+ "title": "Why You Wake Up Right Before Your Alarm",
+ "sources": [
+  "Born, Hansen, Marshall, M\u00f6lle & Fehm (1999), Nature 397: anticipating a 6 am wake-up raised ACTH from about an hour before"
+ ],
+ "lines": [
+  {
+   "text": "Your eyes snap open.",
+   "gap": 0.1
+  },
+  {
+   "text": "Six fifty-nine.",
+   "gap": 0.1
+  },
+  {
+   "text": "One minute before your alarm.",
+   "gap": 0.3
+  },
+  {
+   "text": "How?",
+   "gap": 0.3
+  },
+  {
+   "text": "Your body runs a clock, and Brainy secretly watches it.",
+   "gap": 0.25
+  },
+  {
+   "text": "In a 1999 study, people told they'd be woken at six"
+  },
+  {
+   "text": "had a stress hormone spike starting around five.",
+   "gap": 0.3
+  },
+  {
+   "text": "Their bodies got ready an hour early.",
+   "gap": 0.25
+  },
+  {
+   "text": "That spike pushes out cortisol, your body's built-in espresso.",
+   "gap": 0.3
+  },
+  {
+   "text": "So you wake up right before the alarm,",
+   "gap": 0.15
+  },
+  {
+   "text": "and then Brainy hits snooze anyway.",
+   "gap": 0.35
+  },
+  {
+   "text": "Does this happen to you, or do you sleep through five alarms?"
+  }
+ ]
+}

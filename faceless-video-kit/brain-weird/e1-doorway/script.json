@@ -1,0 +1,66 @@
+{
+ "voice": "am_puck",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 0.7,
+ "gap": 0.18,
+ "music": "bouncy",
+ "title": "Why You Forget Why You Walked Into a Room",
+ "sources": [
+  "Radvansky, Krawietz & Tamplin (2011), Quarterly Journal of Experimental Psychology: walking through doorways causes forgetting (event-boundary / 'doorway effect'), Univ. of Notre Dame"
+ ],
+ "lines": [
+  {
+   "text": "You walk into the kitchen, and wait.",
+   "gap": 0.05
+  },
+  {
+   "text": "Why are you here?",
+   "gap": 0.3
+  },
+  {
+   "text": "Blame the door.",
+   "gap": 0.25
+  },
+  {
+   "text": "Up here, Brainy keeps a file on everything you're doing."
+  },
+  {
+   "text": "And a doorway tells him: new scene."
+  },
+  {
+   "text": "So he files the old one away.",
+   "gap": 0.05
+  },
+  {
+   "text": "Aggressively.",
+   "gap": 0.3
+  },
+  {
+   "text": "Your mission? Gone.",
+   "gap": 0.3
+  },
+  {
+   "text": "In a Notre Dame study, people forgot more after walking through a door"
+  },
+  {
+   "text": "than walking the same distance in one room.",
+   "gap": 0.3
+  },
+  {
+   "text": "Walk back, and boom.",
+   "gap": 0.05
+  },
+  {
+   "text": "Scissors. You wanted scissors.",
+   "gap": 0.3
+  },
+  {
+   "text": "Brainy calls this working as intended.",
+   "gap": 0.3
+  },
+  {
+   "text": "What's the dumbest thing you forgot mid-walk?"
+  }
+ ]
+}

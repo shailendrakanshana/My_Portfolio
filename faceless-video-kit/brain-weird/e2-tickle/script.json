@@ -1,0 +1,68 @@
+{
+ "voice": "am_puck",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 0.7,
+ "gap": 0.18,
+ "music": "bouncy",
+ "title": "Why You Can't Tickle Yourself",
+ "sources": [
+  "Blakemore, Wolpert & Frith (1998), Nature Neuroscience: cerebellum predicts and attenuates self-produced touch",
+  "Blakemore, Frith & Wolpert (1999), J. Cognitive Neuroscience: delays added by a robot made self-tickles feel more ticklish"
+ ],
+ "lines": [
+  {
+   "text": "Try tickling yourself.",
+   "gap": 0.05
+  },
+  {
+   "text": "Go on.",
+   "gap": 0.35
+  },
+  {
+   "text": "Nothing.",
+   "gap": 0.1
+  },
+  {
+   "text": "Why?",
+   "gap": 0.3
+  },
+  {
+   "text": "Because before your hand even moves, Brainy gets a memo.",
+   "gap": 0.25
+  },
+  {
+   "text": "Hand. Ribs. Gentle. Boring.",
+   "gap": 0.3
+  },
+  {
+   "text": "Your cerebellum predicts exactly how the touch will feel,"
+  },
+  {
+   "text": "and turns the feeling down.",
+   "gap": 0.3
+  },
+  {
+   "text": "But when someone else does it, there's no memo.",
+   "gap": 0.1
+  },
+  {
+   "text": "Total chaos.",
+   "gap": 0.35
+  },
+  {
+   "text": "Scientists built a tickle robot that you control yourself."
+  },
+  {
+   "text": "Add a tiny delay, and suddenly, it tickles.",
+   "gap": 0.3
+  },
+  {
+   "text": "Brainy hates surprises.",
+   "gap": 0.3
+  },
+  {
+   "text": "Who's the most ticklish person you know? Tag them."
+  }
+ ]
+}
